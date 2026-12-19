@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "hearthling:bright_torch" },
+    { "tag": "minecraft:coals" }
+  ],
+  "result": {
+    "id": "hearthling:bright_torch",
+    "count": 1
+  }
+}

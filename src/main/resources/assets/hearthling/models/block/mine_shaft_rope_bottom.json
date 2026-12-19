@@ -1,0 +1,36 @@
+{
+  "textures": {
+    "particle": "hearthling:block/ws_rope_wicker",
+    "rope": "hearthling:block/ws_rope_wicker",
+    "copper": "hearthling:block/ws_copper_trim",
+    "wood": "hearthling:block/ws_dark_oak",
+    "glow": "hearthling:block/ws_lantern_glow"
+  },
+  "elements": [
+    {
+      "from": [7, 11, 7],
+      "to": [9, 13, 18],
+      "rotation": { "angle": -45, "axis": "x", "origin": [8, 8, 8] },
+      "faces": {
+        "north": { "uv": [6, 6, 10, 10], "texture": "#rope" },
+        "east":  { "uv": [0, 6, 16, 10], "texture": "#rope" },
+        "south": { "uv": [6, 6, 10, 10], "texture": "#rope" },
+        "west":  { "uv": [0, 6, 16, 10], "texture": "#rope" },
+        "up":    { "uv": [6, 0, 10, 16], "texture": "#rope" },
+        "down":  { "uv": [6, 0, 10, 16], "texture": "#rope" }
+      }
+    },
+    {
+      "from": [6, 7, 6],
+      "to": [10, 12, 10],
+      "faces": {
+        "north": { "uv": [4, 4, 12, 12], "texture": "#copper" },
+        "east":  { "uv": [4, 4, 12, 12], "texture": "#copper" },
+        "south": { "uv": [4, 4, 12, 12], "texture": "#copper" },
+        "west":  { "uv": [4, 4, 12, 12], "texture": "#copper" },
+        "up":    { "uv": [4, 4, 12, 12], "texture": "#wood" },
+        "down":  { "uv": [4, 4, 12, 12], "texture": "#glow" }
+      }
+    }
+  ]
+}

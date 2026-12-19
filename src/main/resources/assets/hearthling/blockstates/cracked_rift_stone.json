@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "hearthling:block/cracked_rift_stone_0"
+    },
+    "stage=1": {
+      "model": "hearthling:block/cracked_rift_stone_1"
+    },
+    "stage=2": {
+      "model": "hearthling:block/cracked_rift_stone_2"
+    },
+    "stage=3": {
+      "model": "hearthling:block/cracked_rift_stone_3"
+    }
+  }
+}

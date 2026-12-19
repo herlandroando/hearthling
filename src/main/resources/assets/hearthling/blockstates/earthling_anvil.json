@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/earthling_anvil"
+    },
+    "facing=east": {
+      "model": "hearthling:block/earthling_anvil",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/earthling_anvil",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/earthling_anvil",
+      "y": 270
+    }
+  }
+}

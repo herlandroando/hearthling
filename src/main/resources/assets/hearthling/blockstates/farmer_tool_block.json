@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/farmer_tool_block"
+    },
+    "facing=east": {
+      "model": "hearthling:block/farmer_tool_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/farmer_tool_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/farmer_tool_block",
+      "y": 270
+    }
+  }
+}

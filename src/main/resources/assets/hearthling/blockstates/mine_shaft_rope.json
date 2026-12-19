@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "facing=north,segment=top_anchor": { "model": "hearthling:block/mine_shaft_rope_top" },
+    "facing=east,segment=top_anchor":  { "model": "hearthling:block/mine_shaft_rope_top", "y": 90 },
+    "facing=south,segment=top_anchor": { "model": "hearthling:block/mine_shaft_rope_top", "y": 180 },
+    "facing=west,segment=top_anchor":  { "model": "hearthling:block/mine_shaft_rope_top", "y": 270 },
+
+    "facing=north,segment=slope": { "model": "hearthling:block/mine_shaft_rope" },
+    "facing=east,segment=slope":  { "model": "hearthling:block/mine_shaft_rope", "y": 90 },
+    "facing=south,segment=slope": { "model": "hearthling:block/mine_shaft_rope", "y": 180 },
+    "facing=west,segment=slope":  { "model": "hearthling:block/mine_shaft_rope", "y": 270 },
+
+    "facing=north,segment=bottom_end": { "model": "hearthling:block/mine_shaft_rope_bottom" },
+    "facing=east,segment=bottom_end":  { "model": "hearthling:block/mine_shaft_rope_bottom", "y": 90 },
+    "facing=south,segment=bottom_end": { "model": "hearthling:block/mine_shaft_rope_bottom", "y": 180 },
+    "facing=west,segment=bottom_end":  { "model": "hearthling:block/mine_shaft_rope_bottom", "y": 270 }
+  }
+}

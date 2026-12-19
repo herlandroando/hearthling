@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PIP",
+    "TAT",
+    "BBB"
+  ],
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "I": { "item": "minecraft:iron_pickaxe" },
+    "T": { "item": "minecraft:torch" },
+    "A": { "tag": "c:gems/amethyst" },
+    "B": { "tag": "minecraft:stone_bricks" }
+  },
+  "result": {
+    "id": "hearthling:mine_shaft_gate",
+    "count": 1
+  }
+}

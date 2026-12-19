@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/inventory_shelf"
+    },
+    "facing=east": {
+      "model": "hearthling:block/inventory_shelf",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/inventory_shelf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/inventory_shelf",
+      "y": 270
+    }
+  }
+}

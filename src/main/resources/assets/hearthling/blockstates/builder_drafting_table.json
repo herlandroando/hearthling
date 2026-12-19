@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/builder_drafting_table"
+    },
+    "facing=east": {
+      "model": "hearthling:block/builder_drafting_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/builder_drafting_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/builder_drafting_table",
+      "y": 270
+    }
+  }
+}

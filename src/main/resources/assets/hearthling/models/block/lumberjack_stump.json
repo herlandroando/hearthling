@@ -1,0 +1,114 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bark": "hearthling:block/ws_stump_bark",
+    "rings": "hearthling:block/ws_stump_rings",
+    "oak": "hearthling:block/ws_oak_plank",
+    "iron": "hearthling:block/ws_forged_iron",
+    "copper": "hearthling:block/ws_copper_trim",
+    "stone": "hearthling:block/ws_moss_deepslate",
+    "particle": "hearthling:block/lumberjack_stump"
+  },
+  "elements": [
+    {
+      "name": "root_base_n",
+      "from": [3.5, 0, 1.0],
+      "to": [10.5, 3.5, 3.5],
+      "faces": {
+        "north": { "uv": [3, 12, 10, 16], "texture": "#bark" },
+        "east":  { "uv": [1, 12, 3, 16],  "texture": "#bark" },
+        "west":  { "uv": [1, 12, 3, 16],  "texture": "#bark" },
+        "up":    { "uv": [3, 1, 10, 4],   "texture": "#stone" },
+        "down":  { "uv": [3, 1, 10, 4],   "texture": "#bark", "cullface": "down" }
+      }
+    },
+    {
+      "name": "root_base_s",
+      "from": [3.5, 0, 12.5],
+      "to": [10.5, 3.5, 15.0],
+      "faces": {
+        "south": { "uv": [3, 12, 10, 16], "texture": "#bark" },
+        "east":  { "uv": [1, 12, 3, 16],  "texture": "#bark" },
+        "west":  { "uv": [1, 12, 3, 16],  "texture": "#bark" },
+        "up":    { "uv": [3, 1, 10, 4],   "texture": "#stone" },
+        "down":  { "uv": [3, 1, 10, 4],   "texture": "#bark", "cullface": "down" }
+      }
+    },
+    {
+      "name": "root_base_w",
+      "from": [1.0, 0, 4.0],
+      "to": [3.0, 3.5, 12.0],
+      "faces": {
+        "north": { "uv": [1, 12, 3, 16], "texture": "#bark" },
+        "south": { "uv": [1, 12, 3, 16], "texture": "#bark" },
+        "west":  { "uv": [4, 12, 12, 16], "texture": "#bark" },
+        "up":    { "uv": [1, 4, 3, 12],  "texture": "#stone" },
+        "down":  { "uv": [1, 4, 3, 12],  "texture": "#bark", "cullface": "down" }
+      }
+    },
+    {
+      "name": "stump_trunk",
+      "from": [2.5, 0, 3.0],
+      "to": [12.0, 11.5, 13.0],
+      "faces": {
+        "north": { "uv": [2, 2, 13, 16], "texture": "#bark" },
+        "south": { "uv": [2, 2, 13, 16], "texture": "#bark" },
+        "east":  { "uv": [2, 2, 13, 16], "texture": "#bark" },
+        "west":  { "uv": [2, 2, 13, 16], "texture": "#bark" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#rings" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#bark", "cullface": "down" }
+      }
+    },
+    {
+      "name": "split_log_1",
+      "from": [12.0, 0, 3.5],
+      "to": [15.0, 3.0, 12.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#rings" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#rings" },
+        "east":  { "uv": [3, 0, 12, 3],  "texture": "#bark" },
+        "up":    { "uv": [0, 3, 3, 12],  "texture": "#bark" },
+        "down":  { "uv": [0, 3, 3, 12],  "texture": "#bark", "cullface": "down" }
+      }
+    },
+    {
+      "name": "split_log_2",
+      "from": [12.0, 3.0, 4.5],
+      "to": [14.8, 5.6, 11.8],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#rings" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#rings" },
+        "east":  { "uv": [4, 0, 11, 3],  "texture": "#bark" },
+        "west":  { "uv": [4, 0, 11, 3],  "texture": "#bark" },
+        "up":    { "uv": [0, 4, 3, 11],  "texture": "#oak" }
+      }
+    },
+    {
+      "name": "axe_blade",
+      "from": [4.5, 10.2, 7.3],
+      "to": [8.5, 13.4, 8.7],
+      "rotation": { "origin": [6.5, 11.5, 8.0], "axis": "z", "angle": -22.5 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#iron" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#iron" },
+        "east":  { "uv": [0, 0, 4, 16],  "texture": "#copper" },
+        "west":  { "uv": [0, 0, 4, 16],  "texture": "#iron" },
+        "up":    { "uv": [0, 0, 16, 4],  "texture": "#iron" }
+      }
+    },
+    {
+      "name": "axe_handle",
+      "from": [7.5, 11.2, 7.5],
+      "to": [14.5, 12.2, 8.5],
+      "rotation": { "origin": [7.5, 11.7, 8.0], "axis": "z", "angle": 22.5 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#oak" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#oak" },
+        "east":  { "uv": [0, 0, 4, 4],  "texture": "#copper" },
+        "up":    { "uv": [0, 0, 16, 4], "texture": "#oak" },
+        "down":  { "uv": [0, 0, 16, 4], "texture": "#oak" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/lumberjack_stump"
+    },
+    "facing=east": {
+      "model": "hearthling:block/lumberjack_stump",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/lumberjack_stump",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/lumberjack_stump",
+      "y": 270
+    }
+  }
+}

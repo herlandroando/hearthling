@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:cobblestones"
+    },
+    "T": {
+      "item": "minecraft:campfire"
+    },
+    "C": {
+      "item": "minecraft:smoker"
+    }
+  },
+  "result": {
+    "id": "hearthling:kitchen_hearth",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "hearthling:item/bright_torch_portable",
+  "overrides": [
+    {
+      "predicate": {
+        "hearthling:extinguished": 1.0
+      },
+      "model": "hearthling:item/bright_torch_portable_off"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "stone": "hearthling:block/ws_moss_deepslate",
+    "oak": "hearthling:block/ws_oak_plank",
+    "dark": "hearthling:block/ws_dark_oak",
+    "soil": "hearthling:block/ws_soil_planter",
+    "herbs": "hearthling:block/ws_herb_sprouts",
+    "copper": "hearthling:block/ws_copper_trim",
+    "iron": "hearthling:block/ws_forged_iron",
+    "rope": "hearthling:block/ws_rope_wicker",
+    "particle": "hearthling:block/farmer_tool_block"
+  },
+  "elements": [
+    {
+      "name": "stone_footing",
+      "from": [1, 0, 2],
+      "to": [15, 2, 14],
+      "faces": {
+        "north": { "uv": [1, 14, 15, 16], "texture": "#stone" },
+        "south": { "uv": [1, 14, 15, 16], "texture": "#stone" },
+        "east":  { "uv": [2, 14, 14, 16], "texture": "#stone" },
+        "west":  { "uv": [2, 14, 14, 16], "texture": "#stone" },
+        "up":    { "uv": [1, 2, 15, 14],  "texture": "#stone" },
+        "down":  { "uv": [1, 2, 15, 14],  "texture": "#stone", "cullface": "down" }
+      }
+    },
+    {
+      "name": "leg_nw",
+      "from": [1.5, 2, 2.5],
+      "to": [3.5, 9, 4.5],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "south": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "east":  { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "west":  { "uv": [0, 0, 4, 14], "texture": "#dark" }
+      }
+    },
+    {
+      "name": "leg_ne",
+      "from": [12.5, 2, 2.5],
+      "to": [14.5, 9, 4.5],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "south": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "east":  { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "west":  { "uv": [0, 0, 4, 14], "texture": "#dark" }
+      }
+    },
+    {
+      "name": "leg_sw",
+      "from": [1.5, 2, 11.5],
+      "to": [3.5, 9, 13.5],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "south": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "east":  { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "west":  { "uv": [0, 0, 4, 14], "texture": "#dark" }
+      }
+    },
+    {
+      "name": "leg_se",
+      "from": [12.5, 2, 11.5],
+      "to": [14.5, 9, 13.5],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "south": { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "east":  { "uv": [0, 0, 4, 14], "texture": "#dark" },
+        "west":  { "uv": [0, 0, 4, 14], "texture": "#dark" }
+      }
+    },
+    {
+      "name": "under_crate",
+      "from": [4, 2, 4.5],
+      "to": [10, 6, 11],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#oak" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#oak" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#oak" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#oak" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "bench_deck",
+      "from": [1, 9, 2],
+      "to": [15, 11, 14],
+      "faces": {
+        "north": { "uv": [1, 0, 15, 2], "texture": "#oak" },
+        "south": { "uv": [1, 0, 15, 2], "texture": "#oak" },
+        "east":  { "uv": [2, 0, 14, 2], "texture": "#oak" },
+        "west":  { "uv": [2, 0, 14, 2], "texture": "#oak" },
+        "up":    { "uv": [1, 2, 15, 14], "texture": "#oak" },
+        "down":  { "uv": [1, 2, 15, 14], "texture": "#dark" }
+      }
+    },
+    {
+      "name": "planter_soil",
+      "from": [2, 11, 3.5],
+      "to": [9.5, 12.6, 11.5],
+      "faces": {
+        "up": { "uv": [0, 0, 16, 16], "texture": "#soil" }
+      }
+    },
+    {
+      "name": "planter_wall_n",
+      "from": [1.5, 11, 2.5],
+      "to": [10.5, 13, 3.5],
+      "faces": {
+        "north": { "uv": [1, 0, 10, 2], "texture": "#dark" },
+        "south": { "uv": [1, 0, 10, 2], "texture": "#dark" },
+        "east":  { "uv": [0, 0, 1, 2], "texture": "#dark" },
+        "west":  { "uv": [0, 0, 1, 2], "texture": "#dark" },
+        "up":    { "uv": [1, 2, 10, 3], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "planter_wall_s",
+      "from": [1.5, 11, 11.5],
+      "to": [10.5, 13, 12.5],
+      "faces": {
+        "north": { "uv": [1, 0, 10, 2], "texture": "#dark" },
+        "south": { "uv": [1, 0, 10, 2], "texture": "#dark" },
+        "east":  { "uv": [0, 0, 1, 2], "texture": "#dark" },
+        "west":  { "uv": [0, 0, 1, 2], "texture": "#dark" },
+        "up":    { "uv": [1, 2, 10, 3], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "planter_wall_w",
+      "from": [1.5, 11, 3.5],
+      "to": [2.5, 13, 11.5],
+      "faces": {
+        "east": { "uv": [3, 0, 11, 2], "texture": "#dark" },
+        "west": { "uv": [3, 0, 11, 2], "texture": "#dark" },
+        "up":   { "uv": [3, 0, 11, 1], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "planter_wall_e",
+      "from": [9.5, 11, 3.5],
+      "to": [10.5, 13, 11.5],
+      "faces": {
+        "east": { "uv": [3, 0, 11, 2], "texture": "#dark" },
+        "west": { "uv": [3, 0, 11, 2], "texture": "#dark" },
+        "up":   { "uv": [3, 0, 11, 1], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "herb_cross_a",
+      "from": [2.5, 12.4, 7.5],
+      "to": [9.0, 16.0, 7.5],
+      "shade": false,
+      "rotation": { "origin": [5.75, 14.0, 7.5], "axis": "y", "angle": 45 },
+      "faces": {
+        "north": { "uv": [0, 4, 16, 16], "texture": "#herbs" },
+        "south": { "uv": [0, 4, 16, 16], "texture": "#herbs" }
+      }
+    },
+    {
+      "name": "herb_cross_b",
+      "from": [2.5, 12.4, 7.5],
+      "to": [9.0, 16.0, 7.5],
+      "shade": false,
+      "rotation": { "origin": [5.75, 14.0, 7.5], "axis": "y", "angle": -45 },
+      "faces": {
+        "north": { "uv": [0, 4, 16, 16], "texture": "#herbs" },
+        "south": { "uv": [0, 4, 16, 16], "texture": "#herbs" }
+      }
+    },
+    {
+      "name": "watering_can_body",
+      "from": [11.2, 11, 3.8],
+      "to": [14.2, 14, 6.8],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#copper" }
+      }
+    },
+    {
+      "name": "watering_can_spout",
+      "from": [12.0, 12.2, 2.2],
+      "to": [13.0, 13.4, 3.8],
+      "rotation": { "origin": [12.5, 12.8, 3.8], "axis": "x", "angle": 22.5 },
+      "faces": {
+        "north": { "uv": [4, 4, 12, 12], "texture": "#copper" },
+        "east":  { "uv": [4, 4, 12, 12], "texture": "#copper" },
+        "west":  { "uv": [4, 4, 12, 12], "texture": "#copper" },
+        "up":    { "uv": [4, 4, 12, 12], "texture": "#copper" }
+      }
+    },
+    {
+      "name": "twine_coil",
+      "from": [11.4, 11, 8.6],
+      "to": [14.0, 12.8, 11.2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#rope" }
+      }
+    },
+    {
+      "name": "leaning_hoe_handle",
+      "from": [14.5, 1.5, 7.5],
+      "to": [15.4, 15.2, 8.4],
+      "rotation": { "origin": [15.0, 8.0, 8.0], "axis": "x", "angle": -22.5 },
+      "faces": {
+        "north": { "uv": [2, 0, 5, 16], "texture": "#oak" },
+        "south": { "uv": [2, 0, 5, 16], "texture": "#oak" },
+        "east":  { "uv": [2, 0, 5, 16], "texture": "#oak" },
+        "west":  { "uv": [2, 0, 5, 16], "texture": "#oak" },
+        "up":    { "uv": [2, 2, 5, 5], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "leaning_hoe_blade",
+      "from": [14.2, 13.8, 4.8],
+      "to": [15.7, 14.8, 7.8],
+      "rotation": { "origin": [15.0, 8.0, 8.0], "axis": "x", "angle": -22.5 },
+      "faces": {
+        "north": { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "south": { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "east":  { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "west":  { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#iron" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#iron" }
+      }
+    }
+  ]
+}

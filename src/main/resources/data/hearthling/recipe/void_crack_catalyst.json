@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ASA",
+    "SCS",
+    "ASA"
+  ],
+  "key": {
+    "S": { "item": "hearthling:eclipse_sigil" },
+    "A": { "tag": "c:gems/amethyst" },
+    "C": { "tag": "c:obsidians/crying" }
+  },
+  "result": {
+    "id": "hearthling:void_crack_catalyst",
+    "count": 1
+  }
+}

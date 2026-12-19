@@ -1,0 +1,111 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "stone": "hearthling:block/ws_moss_deepslate",
+    "dark": "hearthling:block/ws_dark_oak",
+    "copper": "hearthling:block/ws_copper_trim",
+    "iron": "hearthling:block/ws_forged_iron",
+    "shield": "hearthling:block/ws_shield_pennant",
+    "embers": "hearthling:block/ws_ember_fire",
+    "particle": "hearthling:block/guard_watch_post"
+  },
+  "elements": [
+    {
+      "name": "plinth_lower",
+      "from": [2, 0, 2],
+      "to": [14, 2.5, 14],
+      "faces": {
+        "north": { "uv": [2, 13, 14, 16], "texture": "#stone" },
+        "south": { "uv": [2, 13, 14, 16], "texture": "#stone" },
+        "east":  { "uv": [2, 13, 14, 16], "texture": "#stone" },
+        "west":  { "uv": [2, 13, 14, 16], "texture": "#stone" },
+        "up":    { "uv": [2, 2, 14, 14],  "texture": "#stone" },
+        "down":  { "uv": [2, 2, 14, 14],  "texture": "#stone", "cullface": "down" }
+      }
+    },
+    {
+      "name": "plinth_upper",
+      "from": [4, 2.5, 4],
+      "to": [12, 4.5, 12],
+      "faces": {
+        "north": { "uv": [4, 11, 12, 13], "texture": "#stone" },
+        "south": { "uv": [4, 11, 12, 13], "texture": "#stone" },
+        "east":  { "uv": [4, 11, 12, 13], "texture": "#stone" },
+        "west":  { "uv": [4, 11, 12, 13], "texture": "#stone" },
+        "up":    { "uv": [4, 4, 12, 12],  "texture": "#stone" }
+      }
+    },
+    {
+      "name": "pillar_shaft",
+      "from": [5.5, 4.5, 5.5],
+      "to": [10.5, 18.0, 10.5],
+      "faces": {
+        "north": { "uv": [5, 0, 10, 14], "texture": "#dark" },
+        "south": { "uv": [5, 0, 10, 14], "texture": "#dark" },
+        "east":  { "uv": [5, 0, 10, 14], "texture": "#dark" },
+        "west":  { "uv": [5, 0, 10, 14], "texture": "#dark" }
+      }
+    },
+    {
+      "name": "shield_plaque",
+      "from": [4.5, 9.0, 4.4],
+      "to": [11.5, 15.5, 5.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#shield" },
+        "east":  { "uv": [0, 0, 3, 16],  "texture": "#copper" },
+        "west":  { "uv": [0, 0, 3, 16],  "texture": "#copper" },
+        "up":    { "uv": [0, 0, 16, 3],  "texture": "#copper" },
+        "down":  { "uv": [0, 0, 16, 3],  "texture": "#copper" }
+      }
+    },
+    {
+      "name": "brazier_collar",
+      "from": [4.5, 18.0, 4.5],
+      "to": [11.5, 19.5, 11.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 6], "texture": "#copper" },
+        "south": { "uv": [0, 0, 16, 6], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 16, 6], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 16, 6], "texture": "#copper" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#copper" }
+      }
+    },
+    {
+      "name": "brazier_bowl",
+      "from": [3.5, 19.5, 3.5],
+      "to": [12.5, 21.2, 12.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "south": { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "east":  { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "west":  { "uv": [0, 0, 16, 8], "texture": "#iron" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#embers" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#iron" }
+      }
+    },
+    {
+      "name": "brazier_flame_a",
+      "from": [4.5, 21.2, 8.0],
+      "to": [11.5, 23.8, 8.0],
+      "shade": false,
+      "rotation": { "origin": [8.0, 21.2, 8.0], "axis": "y", "angle": 45 },
+      "faces": {
+        "north": { "uv": [2, 0, 14, 10], "texture": "#embers" },
+        "south": { "uv": [2, 0, 14, 10], "texture": "#embers" }
+      }
+    },
+    {
+      "name": "brazier_flame_b",
+      "from": [4.5, 21.2, 8.0],
+      "to": [11.5, 23.8, 8.0],
+      "shade": false,
+      "rotation": { "origin": [8.0, 21.2, 8.0], "axis": "y", "angle": -45 },
+      "faces": {
+        "north": { "uv": [2, 0, 14, 10], "texture": "#embers" },
+        "south": { "uv": [2, 0, 14, 10], "texture": "#embers" }
+      }
+    }
+  ]
+}

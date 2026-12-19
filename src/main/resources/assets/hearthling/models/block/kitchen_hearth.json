@@ -1,0 +1,211 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "stone": "hearthling:block/ws_moss_deepslate",
+    "brick": "hearthling:block/ws_terracotta_brick",
+    "oak": "hearthling:block/ws_oak_plank",
+    "iron": "hearthling:block/ws_forged_iron",
+    "copper": "hearthling:block/ws_copper_trim",
+    "embers": "hearthling:block/ws_ember_fire",
+    "stew": "hearthling:block/ws_stew_pot",
+    "particle": "hearthling:block/kitchen_hearth"
+  },
+  "elements": [
+    {
+      "name": "stone_plinth",
+      "from": [0.5, 0, 1],
+      "to": [15.5, 2, 15],
+      "faces": {
+        "north": { "uv": [0, 14, 15, 16], "texture": "#stone" },
+        "south": { "uv": [0, 14, 15, 16], "texture": "#stone" },
+        "east":  { "uv": [1, 14, 15, 16], "texture": "#stone" },
+        "west":  { "uv": [1, 14, 15, 16], "texture": "#stone" },
+        "up":    { "uv": [0, 1, 15, 15],  "texture": "#stone" },
+        "down":  { "uv": [0, 1, 15, 15],  "texture": "#stone", "cullface": "down" }
+      }
+    },
+    {
+      "name": "hearth_back",
+      "from": [1, 2, 9.5],
+      "to": [15, 15, 15],
+      "faces": {
+        "north": { "uv": [1, 1, 15, 14], "texture": "#brick" },
+        "south": { "uv": [1, 1, 15, 14], "texture": "#brick" },
+        "east":  { "uv": [9, 1, 15, 14], "texture": "#brick" },
+        "west":  { "uv": [9, 1, 15, 14], "texture": "#brick" }
+      }
+    },
+    {
+      "name": "hearth_left",
+      "from": [1, 2, 2],
+      "to": [4.5, 15, 9.5],
+      "faces": {
+        "north": { "uv": [1, 1, 4, 14], "texture": "#brick" },
+        "east":  { "uv": [2, 1, 9, 14], "texture": "#brick" },
+        "west":  { "uv": [2, 1, 9, 14], "texture": "#brick" }
+      }
+    },
+    {
+      "name": "hearth_right",
+      "from": [11.5, 2, 2],
+      "to": [15, 15, 9.5],
+      "faces": {
+        "north": { "uv": [11, 1, 15, 14], "texture": "#brick" },
+        "east":  { "uv": [2, 1, 9, 14],  "texture": "#brick" },
+        "west":  { "uv": [2, 1, 9, 14],  "texture": "#brick" }
+      }
+    },
+    {
+      "name": "firebox_floor",
+      "from": [4.5, 2, 2],
+      "to": [11.5, 3.5, 9.5],
+      "faces": {
+        "north": { "uv": [4, 12, 11, 14], "texture": "#stone" },
+        "up":    { "uv": [4, 2, 11, 9],   "texture": "#stone" }
+      }
+    },
+    {
+      "name": "firebox_embers",
+      "from": [5.0, 3.5, 3.5],
+      "to": [11.0, 7.0, 9.0],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [2, 4, 14, 15], "texture": "#embers" },
+        "east":  { "uv": [2, 4, 14, 15], "texture": "#embers" },
+        "west":  { "uv": [2, 4, 14, 15], "texture": "#embers" },
+        "up":    { "uv": [2, 4, 14, 14], "texture": "#embers" }
+      }
+    },
+    {
+      "name": "iron_grate",
+      "from": [4.5, 8.2, 2.5],
+      "to": [11.5, 9.2, 8.8],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#iron" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#iron" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#iron" }
+      }
+    },
+    {
+      "name": "stew_pot_body",
+      "from": [5.4, 9.2, 3.2],
+      "to": [10.6, 13.0, 8.4],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#copper" }
+      }
+    },
+    {
+      "name": "stew_pot_handle_w",
+      "from": [4.7, 11.4, 5.0],
+      "to": [5.4, 12.6, 6.6],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 8], "texture": "#iron" },
+        "south": { "uv": [0, 0, 4, 8], "texture": "#iron" },
+        "west":  { "uv": [0, 0, 8, 8], "texture": "#iron" },
+        "up":    { "uv": [0, 0, 4, 8], "texture": "#iron" },
+        "down":  { "uv": [0, 0, 4, 8], "texture": "#iron" }
+      }
+    },
+    {
+      "name": "stew_pot_handle_e",
+      "from": [10.6, 11.4, 5.0],
+      "to": [11.3, 12.6, 6.6],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 8], "texture": "#iron" },
+        "south": { "uv": [0, 0, 4, 8], "texture": "#iron" },
+        "east":  { "uv": [0, 0, 8, 8], "texture": "#iron" },
+        "up":    { "uv": [0, 0, 4, 8], "texture": "#iron" },
+        "down":  { "uv": [0, 0, 4, 8], "texture": "#iron" }
+      }
+    },
+    {
+      "name": "stew_pot_surface",
+      "from": [5.4, 13.0, 3.2],
+      "to": [10.6, 13.5, 8.4],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 0, 16, 2], "texture": "#copper" },
+        "south": { "uv": [0, 0, 16, 2], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 16, 2], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 16, 2], "texture": "#copper" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#stew" }
+      }
+    },
+    {
+      "name": "mantle_ledge",
+      "from": [0.5, 15, 1.5],
+      "to": [15.5, 16.5, 15.2],
+      "faces": {
+        "north": { "uv": [0, 0, 15, 2], "texture": "#oak" },
+        "south": { "uv": [0, 0, 15, 2], "texture": "#oak" },
+        "east":  { "uv": [1, 0, 15, 2], "texture": "#oak" },
+        "west":  { "uv": [1, 0, 15, 2], "texture": "#oak" },
+        "up":    { "uv": [0, 1, 15, 15], "texture": "#oak" },
+        "down":  { "uv": [0, 1, 15, 15], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "spice_jar_left",
+      "from": [1.8, 16.5, 2.5],
+      "to": [3.8, 19.0, 4.5],
+      "faces": {
+        "north": { "uv": [0, 0, 8, 10], "texture": "#copper" },
+        "south": { "uv": [0, 0, 8, 10], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 8, 10], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 8, 10], "texture": "#copper" },
+        "up":    { "uv": [0, 0, 8, 8],  "texture": "#copper" }
+      }
+    },
+    {
+      "name": "spice_jar_right",
+      "from": [12.2, 16.5, 3.0],
+      "to": [14.0, 18.6, 4.8],
+      "faces": {
+        "north": { "uv": [0, 0, 8, 10], "texture": "#brick" },
+        "south": { "uv": [0, 0, 8, 10], "texture": "#brick" },
+        "east":  { "uv": [0, 0, 8, 10], "texture": "#brick" },
+        "west":  { "uv": [0, 0, 8, 10], "texture": "#brick" },
+        "up":    { "uv": [0, 0, 8, 8],  "texture": "#oak" }
+      }
+    },
+    {
+      "name": "chimney_lower",
+      "from": [4, 16.5, 8],
+      "to": [12, 20.5, 14.5],
+      "faces": {
+        "north": { "uv": [4, 2, 12, 6], "texture": "#brick" },
+        "south": { "uv": [4, 2, 12, 6], "texture": "#brick" },
+        "east":  { "uv": [4, 2, 11, 6], "texture": "#brick" },
+        "west":  { "uv": [4, 2, 11, 6], "texture": "#brick" }
+      }
+    },
+    {
+      "name": "chimney_upper",
+      "from": [4.8, 20.5, 8.6],
+      "to": [11.2, 22.5, 13.9],
+      "faces": {
+        "north": { "uv": [4, 8, 11, 10], "texture": "#brick" },
+        "south": { "uv": [4, 8, 11, 10], "texture": "#brick" },
+        "east":  { "uv": [4, 8, 10, 10], "texture": "#brick" },
+        "west":  { "uv": [4, 8, 10, 10], "texture": "#brick" }
+      }
+    },
+    {
+      "name": "chimney_cap",
+      "from": [4.2, 22.5, 8.0],
+      "to": [11.8, 23.5, 14.5],
+      "faces": {
+        "north": { "uv": [4, 0, 12, 2], "texture": "#stone" },
+        "south": { "uv": [4, 0, 12, 2], "texture": "#stone" },
+        "east":  { "uv": [4, 0, 11, 2], "texture": "#stone" },
+        "west":  { "uv": [4, 0, 11, 2], "texture": "#stone" },
+        "up":    { "uv": [4, 4, 12, 11], "texture": "#stone" },
+        "down":  { "uv": [4, 4, 12, 11], "texture": "#stone" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "hearthling:block/umbral_siege_stair",
+    "side": "hearthling:block/umbral_siege_stair",
+    "top": "hearthling:block/umbral_siege_stair"
+  }
+}

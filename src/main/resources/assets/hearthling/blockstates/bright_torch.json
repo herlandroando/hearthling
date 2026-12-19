@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=true": { "model": "hearthling:block/bright_torch" },
+    "lit=false": { "model": "hearthling:block/bright_torch_off" }
+  }
+}

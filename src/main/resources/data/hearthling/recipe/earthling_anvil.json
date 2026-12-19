@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:ingots/iron"
+    },
+    "T": {
+      "tag": "c:ingots/copper"
+    },
+    "C": {
+      "tag": "minecraft:anvil"
+    }
+  },
+  "result": {
+    "id": "hearthling:earthling_anvil",
+    "count": 1
+  }
+}

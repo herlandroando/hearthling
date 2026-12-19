@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/guard_watch_post"
+    },
+    "facing=east": {
+      "model": "hearthling:block/guard_watch_post",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/guard_watch_post",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/guard_watch_post",
+      "y": 270
+    }
+  }
+}

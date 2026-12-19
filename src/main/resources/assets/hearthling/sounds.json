@@ -1,0 +1,164 @@
+{
+  "earthling.voice.ready": {
+    "subtitle": "subtitles.hearthling.earthling.ready",
+    "sounds": [
+      { "name": "hearthling:earthling/ready", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.hi": {
+    "subtitle": "subtitles.hearthling.earthling.hi",
+    "sounds": [
+      { "name": "hearthling:earthling/hi", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.sleepy": {
+    "subtitle": "subtitles.hearthling.earthling.sleepy",
+    "sounds": [
+      { "name": "hearthling:earthling/sleepy", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.rest": {
+    "subtitle": "subtitles.hearthling.earthling.rest",
+    "sounds": [
+      { "name": "hearthling:earthling/rest", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.on_it": {
+    "subtitle": "subtitles.hearthling.earthling.on_it",
+    "sounds": [
+      { "name": "hearthling:earthling/on_it", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.digging_time": {
+    "subtitle": "subtitles.hearthling.earthling.digging_time",
+    "sounds": [
+      { "name": "hearthling:earthling/digging_time", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.leave_to_me": {
+    "subtitle": "subtitles.hearthling.earthling.leave_to_me",
+    "sounds": [
+      { "name": "hearthling:earthling/leave_to_me", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.shiny": {
+    "subtitle": "subtitles.hearthling.earthling.shiny",
+    "sounds": [
+      { "name": "hearthling:earthling/shiny", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.found_some": {
+    "subtitle": "subtitles.hearthling.earthling.found_some",
+    "sounds": [
+      { "name": "hearthling:earthling/found_some", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.bag_glowing": {
+    "subtitle": "subtitles.hearthling.earthling.bag_glowing",
+    "sounds": [
+      { "name": "hearthling:earthling/bag_glowing", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.up_we_go": {
+    "subtitle": "subtitles.hearthling.earthling.up_we_go",
+    "sounds": [
+      { "name": "hearthling:earthling/up_we_go", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.catching_it": {
+    "subtitle": "subtitles.hearthling.earthling.catching_it",
+    "sounds": [
+      { "name": "hearthling:earthling/catching_it", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.right_behind_you": {
+    "subtitle": "subtitles.hearthling.earthling.right_behind_you",
+    "sounds": [
+      { "name": "hearthling:earthling/right_behind_you", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.eat_yummy": {
+    "subtitle": "subtitles.hearthling.earthling.eat_yummy",
+    "sounds": [
+      { "name": "hearthling:earthling/eat_yummy", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.eat_tasty": {
+    "subtitle": "subtitles.hearthling.earthling.eat_tasty",
+    "sounds": [
+      { "name": "hearthling:earthling/eat_tasty", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.hurt_ouchie": {
+    "subtitle": "subtitles.hearthling.earthling.hurt_ouchie",
+    "sounds": [
+      { "name": "hearthling:earthling/hurt_ouchie", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.hurt_eek": {
+    "subtitle": "subtitles.hearthling.earthling.hurt_eek",
+    "sounds": [
+      { "name": "hearthling:earthling/hurt_eek", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.retreat_totem": {
+    "subtitle": "subtitles.hearthling.earthling.retreat_totem",
+    "sounds": [
+      { "name": "hearthling:earthling/retreat_totem", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.guard_stay_back": {
+    "subtitle": "subtitles.hearthling.earthling.guard_stay_back",
+    "sounds": [
+      { "name": "hearthling:earthling/guard_stay_back", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.guard_protect": {
+    "subtitle": "subtitles.hearthling.earthling.guard_protect",
+    "sounds": [
+      { "name": "hearthling:earthling/guard_protect", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.task_farm": {
+    "subtitle": "subtitles.hearthling.earthling.task_farm",
+    "sounds": [
+      { "name": "hearthling:earthling/task_farm", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.task_cook": {
+    "subtitle": "subtitles.hearthling.earthling.task_cook",
+    "sounds": [
+      { "name": "hearthling:earthling/task_cook", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.task_build": {
+    "subtitle": "subtitles.hearthling.earthling.task_build",
+    "sounds": [
+      { "name": "hearthling:earthling/task_build", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.idle_chirp": {
+    "subtitle": "subtitles.hearthling.earthling.idle_chirp",
+    "sounds": [
+      { "name": "hearthling:earthling/idle_chirp", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.master_hi": {
+    "subtitle": "subtitles.hearthling.earthling.master_hi",
+    "sounds": [
+      { "name": "hearthling:earthling/master_hi", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.master_yay": {
+    "subtitle": "subtitles.hearthling.earthling.master_yay",
+    "sounds": [
+      { "name": "hearthling:earthling/master_yay", "volume": 0.6 }
+    ]
+  },
+  "earthling.voice.master_noticed": {
+    "subtitle": "subtitles.hearthling.earthling.master_noticed",
+    "sounds": [
+      { "name": "hearthling:earthling/master_noticed", "volume": 0.6 }
+    ]
+  }
+}

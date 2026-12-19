@@ -1,0 +1,209 @@
+{
+    "variants":  {
+                     "facing=south,half=top,shape=outer_left":  {
+                                                                    "y":  90,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                    "x":  180
+                                                                },
+                     "facing=north,half=bottom,shape=inner_right":  {
+                                                                        "y":  270,
+                                                                        "uvlock":  true,
+                                                                        "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                    },
+                     "facing=north,half=bottom,shape=outer_left":  {
+                                                                       "y":  180,
+                                                                       "uvlock":  true,
+                                                                       "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                   },
+                     "facing=east,half=top,shape=inner_left":  {
+                                                                   "uvlock":  true,
+                                                                   "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                   "x":  180
+                                                               },
+                     "facing=south,half=top,shape=inner_left":  {
+                                                                    "y":  90,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                    "x":  180
+                                                                },
+                     "facing=south,half=bottom,shape=straight":  {
+                                                                     "y":  90,
+                                                                     "uvlock":  true,
+                                                                     "model":  "hearthling:block/umbral_siege_stair"
+                                                                 },
+                     "facing=north,half=bottom,shape=inner_left":  {
+                                                                       "y":  180,
+                                                                       "uvlock":  true,
+                                                                       "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                   },
+                     "facing=south,half=bottom,shape=outer_left":  {
+                                                                       "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                   },
+                     "facing=west,half=top,shape=outer_left":  {
+                                                                   "y":  180,
+                                                                   "uvlock":  true,
+                                                                   "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                   "x":  180
+                                                               },
+                     "facing=east,half=bottom,shape=outer_left":  {
+                                                                      "y":  270,
+                                                                      "uvlock":  true,
+                                                                      "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                  },
+                     "facing=south,half=top,shape=inner_right":  {
+                                                                     "y":  180,
+                                                                     "uvlock":  true,
+                                                                     "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                     "x":  180
+                                                                 },
+                     "facing=west,half=bottom,shape=straight":  {
+                                                                    "y":  180,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair"
+                                                                },
+                     "facing=east,half=bottom,shape=outer_right":  {
+                                                                       "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                   },
+                     "facing=south,half=bottom,shape=inner_left":  {
+                                                                       "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                   },
+                     "facing=north,half=top,shape=inner_left":  {
+                                                                    "y":  270,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                    "x":  180
+                                                                },
+                     "facing=north,half=bottom,shape=outer_right":  {
+                                                                        "y":  270,
+                                                                        "uvlock":  true,
+                                                                        "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                    },
+                     "facing=west,half=bottom,shape=inner_left":  {
+                                                                      "y":  90,
+                                                                      "uvlock":  true,
+                                                                      "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                  },
+                     "facing=south,half=top,shape=outer_right":  {
+                                                                     "y":  180,
+                                                                     "uvlock":  true,
+                                                                     "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                     "x":  180
+                                                                 },
+                     "facing=west,half=top,shape=straight":  {
+                                                                 "y":  180,
+                                                                 "uvlock":  true,
+                                                                 "model":  "hearthling:block/umbral_siege_stair",
+                                                                 "x":  180
+                                                             },
+                     "facing=north,half=top,shape=inner_right":  {
+                                                                     "uvlock":  true,
+                                                                     "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                     "x":  180
+                                                                 },
+                     "facing=south,half=top,shape=straight":  {
+                                                                  "y":  90,
+                                                                  "uvlock":  true,
+                                                                  "model":  "hearthling:block/umbral_siege_stair",
+                                                                  "x":  180
+                                                              },
+                     "facing=east,half=bottom,shape=straight":  {
+                                                                    "model":  "hearthling:block/umbral_siege_stair"
+                                                                },
+                     "facing=north,half=top,shape=outer_right":  {
+                                                                     "uvlock":  true,
+                                                                     "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                     "x":  180
+                                                                 },
+                     "facing=east,half=bottom,shape=inner_left":  {
+                                                                      "y":  270,
+                                                                      "uvlock":  true,
+                                                                      "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                  },
+                     "facing=west,half=bottom,shape=inner_right":  {
+                                                                       "y":  180,
+                                                                       "uvlock":  true,
+                                                                       "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                   },
+                     "facing=east,half=top,shape=outer_right":  {
+                                                                    "y":  90,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                    "x":  180
+                                                                },
+                     "facing=west,half=bottom,shape=outer_left":  {
+                                                                      "y":  90,
+                                                                      "uvlock":  true,
+                                                                      "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                  },
+                     "facing=east,half=top,shape=outer_left":  {
+                                                                   "uvlock":  true,
+                                                                   "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                   "x":  180
+                                                               },
+                     "facing=north,half=top,shape=straight":  {
+                                                                  "y":  270,
+                                                                  "uvlock":  true,
+                                                                  "model":  "hearthling:block/umbral_siege_stair",
+                                                                  "x":  180
+                                                              },
+                     "facing=south,half=bottom,shape=outer_right":  {
+                                                                        "y":  90,
+                                                                        "uvlock":  true,
+                                                                        "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                    },
+                     "facing=north,half=bottom,shape=straight":  {
+                                                                     "y":  270,
+                                                                     "uvlock":  true,
+                                                                     "model":  "hearthling:block/umbral_siege_stair"
+                                                                 },
+                     "facing=west,half=top,shape=inner_right":  {
+                                                                    "y":  270,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                    "x":  180
+                                                                },
+                     "facing=west,half=bottom,shape=outer_right":  {
+                                                                       "y":  180,
+                                                                       "uvlock":  true,
+                                                                       "model":  "hearthling:block/umbral_siege_stair_outer"
+                                                                   },
+                     "facing=west,half=top,shape=outer_right":  {
+                                                                    "y":  270,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                    "x":  180
+                                                                },
+                     "facing=east,half=top,shape=inner_right":  {
+                                                                    "y":  90,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                    "x":  180
+                                                                },
+                     "facing=west,half=top,shape=inner_left":  {
+                                                                   "y":  180,
+                                                                   "uvlock":  true,
+                                                                   "model":  "hearthling:block/umbral_siege_stair_inner",
+                                                                   "x":  180
+                                                               },
+                     "facing=north,half=top,shape=outer_left":  {
+                                                                    "y":  270,
+                                                                    "uvlock":  true,
+                                                                    "model":  "hearthling:block/umbral_siege_stair_outer",
+                                                                    "x":  180
+                                                                },
+                     "facing=south,half=bottom,shape=inner_right":  {
+                                                                        "y":  90,
+                                                                        "uvlock":  true,
+                                                                        "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                    },
+                     "facing=east,half=top,shape=straight":  {
+                                                                 "uvlock":  true,
+                                                                 "model":  "hearthling:block/umbral_siege_stair",
+                                                                 "x":  180
+                                                             },
+                     "facing=east,half=bottom,shape=inner_right":  {
+                                                                       "model":  "hearthling:block/umbral_siege_stair_inner"
+                                                                   }
+                 }
+}

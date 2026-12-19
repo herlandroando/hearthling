@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "CKC",
+    " A "
+  ],
+  "key": {
+    "A": { "tag": "c:gems/amethyst" },
+    "C": { "tag": "minecraft:coals" },
+    "K": { "item": "minecraft:clock" }
+  },
+  "result": {
+    "id": "hearthling:umbral_incense",
+    "count": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hearthling:block/mine_shaft_gate" },
+    "facing=east":  { "model": "hearthling:block/mine_shaft_gate", "y": 90 },
+    "facing=south": { "model": "hearthling:block/mine_shaft_gate", "y": 180 },
+    "facing=west":  { "model": "hearthling:block/mine_shaft_gate", "y": 270 }
+  }
+}

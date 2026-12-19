@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/barn_trough"
+    },
+    "facing=east": {
+      "model": "hearthling:block/barn_trough",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/barn_trough",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/barn_trough",
+      "y": 270
+    }
+  }
+}

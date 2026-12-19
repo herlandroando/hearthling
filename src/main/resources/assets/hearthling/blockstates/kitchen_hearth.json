@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthling:block/kitchen_hearth"
+    },
+    "facing=east": {
+      "model": "hearthling:block/kitchen_hearth",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthling:block/kitchen_hearth",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthling:block/kitchen_hearth",
+      "y": 270
+    }
+  }
+}

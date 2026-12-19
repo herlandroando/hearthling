@@ -1,0 +1,162 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "stone": "hearthling:block/ws_moss_deepslate",
+    "oak": "hearthling:block/ws_oak_plank",
+    "dark": "hearthling:block/ws_dark_oak",
+    "rope": "hearthling:block/ws_rope_wicker",
+    "copper": "hearthling:block/ws_copper_trim",
+    "iron": "hearthling:block/ws_forged_iron",
+    "lantern": "hearthling:block/ws_lantern_glow",
+    "particle": "hearthling:block/angler_dock_post"
+  },
+  "elements": [
+    {
+      "name": "stone_plinth",
+      "from": [3.5, 0, 3.5],
+      "to": [12.5, 2.5, 12.5],
+      "faces": {
+        "north": { "uv": [3, 13, 12, 16], "texture": "#stone" },
+        "south": { "uv": [3, 13, 12, 16], "texture": "#stone" },
+        "east":  { "uv": [3, 13, 12, 16], "texture": "#stone" },
+        "west":  { "uv": [3, 13, 12, 16], "texture": "#stone" },
+        "up":    { "uv": [3, 3, 12, 12],  "texture": "#stone" },
+        "down":  { "uv": [3, 3, 12, 12],  "texture": "#stone", "cullface": "down" }
+      }
+    },
+    {
+      "name": "dock_piling",
+      "from": [5.5, 2.5, 5.5],
+      "to": [10.5, 21.0, 10.5],
+      "faces": {
+        "north": { "uv": [5, 0, 10, 16], "texture": "#oak" },
+        "south": { "uv": [5, 0, 10, 16], "texture": "#oak" },
+        "east":  { "uv": [5, 0, 10, 16], "texture": "#oak" },
+        "west":  { "uv": [5, 0, 10, 16], "texture": "#oak" }
+      }
+    },
+    {
+      "name": "piling_cap",
+      "from": [5.0, 21.0, 5.0],
+      "to": [11.0, 22.5, 11.0],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#copper" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#copper" }
+      }
+    },
+    {
+      "name": "rope_coil",
+      "from": [5.1, 9.0, 5.1],
+      "to": [10.9, 12.8, 10.9],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 10], "texture": "#rope" },
+        "south": { "uv": [0, 0, 16, 10], "texture": "#rope" },
+        "east":  { "uv": [0, 0, 16, 10], "texture": "#rope" },
+        "west":  { "uv": [0, 0, 16, 10], "texture": "#rope" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#rope" }
+      }
+    },
+    {
+      "name": "wicker_creel",
+      "from": [1.2, 0, 5.5],
+      "to": [5.2, 5.5, 10.5],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#rope" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#dark" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#rope", "cullface": "down" }
+      }
+    },
+    {
+      "name": "creel_lid",
+      "from": [1.0, 5.5, 5.3],
+      "to": [5.3, 6.4, 10.7],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#rope" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#rope" },
+        "east":  { "uv": [0, 0, 16, 4], "texture": "#rope" },
+        "west":  { "uv": [0, 0, 16, 4], "texture": "#rope" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#rope" }
+      }
+    },
+    {
+      "name": "fishing_rod",
+      "from": [11.2, 0.5, 6.8],
+      "to": [12.0, 17.5, 7.6],
+      "rotation": { "origin": [11.6, 8.0, 7.2], "axis": "z", "angle": 22.5 },
+      "faces": {
+        "north": { "uv": [2, 0, 4, 16], "texture": "#oak" },
+        "south": { "uv": [2, 0, 4, 16], "texture": "#oak" },
+        "east":  { "uv": [2, 0, 4, 16], "texture": "#oak" },
+        "west":  { "uv": [2, 0, 4, 16], "texture": "#oak" },
+        "up":    { "uv": [2, 2, 4, 4],  "texture": "#copper" }
+      }
+    },
+    {
+      "name": "lantern_arm",
+      "from": [7.0, 19.2, 1.5],
+      "to": [9.0, 20.6, 5.5],
+      "faces": {
+        "north": { "uv": [0, 0, 4, 4], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 12, 4], "texture": "#iron" },
+        "west":  { "uv": [0, 0, 12, 4], "texture": "#iron" },
+        "up":    { "uv": [0, 0, 4, 12], "texture": "#copper" },
+        "down":  { "uv": [0, 0, 4, 12], "texture": "#iron" }
+      }
+    },
+    {
+      "name": "lantern_chain",
+      "from": [7.5, 17.8, 2.0],
+      "to": [8.5, 19.2, 3.0],
+      "faces": {
+        "north": { "uv": [4, 4, 12, 12], "texture": "#iron" },
+        "south": { "uv": [4, 4, 12, 12], "texture": "#iron" },
+        "east":  { "uv": [4, 4, 12, 12], "texture": "#iron" },
+        "west":  { "uv": [4, 4, 12, 12], "texture": "#iron" }
+      }
+    },
+    {
+      "name": "lantern_cap",
+      "from": [6.2, 17.0, 0.8],
+      "to": [9.8, 17.8, 4.2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#copper" }
+      }
+    },
+    {
+      "name": "lantern_glass",
+      "from": [6.5, 13.5, 1.1],
+      "to": [9.5, 17.0, 3.9],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#lantern" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#lantern" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#lantern" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#lantern" }
+      }
+    },
+    {
+      "name": "lantern_bottom",
+      "from": [6.2, 12.7, 0.8],
+      "to": [9.8, 13.5, 4.2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "east":  { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "west":  { "uv": [0, 0, 16, 4], "texture": "#copper" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#copper" }
+      }
+    }
+  ]
+}

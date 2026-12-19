@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CAC",
+    "IMI",
+    "BBB"
+  ],
+  "key": {
+    "C": { "tag": "c:ingots/copper" },
+    "A": { "tag": "c:gems/amethyst" },
+    "I": { "tag": "c:ingots/iron" },
+    "M": { "tag": "hearthling:earthling_moss" },
+    "B": { "tag": "minecraft:stone_bricks" }
+  },
+  "result": {
+    "id": "hearthling:hearthling_totem",
+    "count": 1
+  }
+}

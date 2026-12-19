@@ -1,0 +1,43 @@
+# Gradle & build outputs
+.gradle/
+build/
+out/
+bin/
+
+# Minecraft runtime, logs & crash reports
+run/
+/logs/
+/crash-reports/
+*.log
+*.log.gz
+hs_err_pid*.log
+replay_pid*.log
+
+# Verification screenshots at repo root
+/ss_verify_*.png
+
+# IDE & editor files
+*.iml
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.swp
+*.swo
+*~
+
+# Python cache (for scripts/)
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment & backups
+.env
+.env.local
+*.bak
+*.tmp

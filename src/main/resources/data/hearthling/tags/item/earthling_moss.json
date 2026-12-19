@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:moss_block",
+    "minecraft:mossy_cobblestone",
+    "minecraft:vine",
+    "minecraft:glow_lichen",
+    "#minecraft:saplings",
+    "#minecraft:leaves"
+  ]
+}

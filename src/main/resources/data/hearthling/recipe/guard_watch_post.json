@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "T": {
+      "item": "minecraft:iron_sword"
+    },
+    "C": {
+      "item": "minecraft:lantern"
+    }
+  },
+  "result": {
+    "id": "hearthling:guard_watch_post",
+    "count": 1
+  }
+}
